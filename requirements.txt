@@ -1,0 +1,5 @@
+# Lista de dependências para instalação automática
+pillow>=9.0.0
+matplotlib>=3.5.0
+tkcalendar>=1.6.1
+pandas>=1.3.0
