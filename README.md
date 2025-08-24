@@ -155,13 +155,6 @@ Para contribuir com o projeto:
 - **Nome**: [Maicon]
 - **Email**: [maiconpinheirov3@gmail.com]
 - **Projeto**: SF_Farmacamp
-
-## 📞 Suporte
-
-Para dúvidas, sugestões ou problemas:
-- Abra uma issue no repositório
-- Entre em contato através do email: [SEU_EMAIL]
-
 ---
 
 **SF_Farmacamp** - Controle financeiro simples e eficiente! 💰📊
